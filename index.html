@@ -130,6 +130,8 @@ ol li{margin:0 0 10px}
       var o = e.origin || ""; if (e.data && e.data.murshid === "ready" && (/\.googleusercontent\.com$/.test(o) || o === "https://script.google.com" || local)) done();
     });
     var slow = setTimeout(function () { if (!ready) show("slow"); }, 15000);
+    // the tutor shows its own loading screen once its page arrives, so the splash can go then
+    f.addEventListener("load", function () { clearTimeout(slow); setTimeout(done, 250); });
     $("b-direct").onclick = function () { clearTimeout(slow); location.href = url; };
     document.body.insertBefore(f, $("splash"));
   }
