@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Murshid</title>
+<meta name="description" content="Your personal exam tutor">
+<meta name="theme-color" content="#0E6B5A">
+<meta name="referrer" content="no-referrer">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="96x96" href="favicon-96.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Murshid">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<style>
+:root{--g:#0E6B5A;--g2:#0a5446;--gold:#E2AC48;--paper:#F2F5F1;--ink:#16201C;--muted:#5B6A63}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--g);color:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.5;-webkit-tap-highlight-color:transparent}
+.ml{display:block;font-size:.88em;opacity:.85;line-height:1.45}
+.screen{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:calc(28px + env(safe-area-inset-top)) 20px calc(28px + env(safe-area-inset-bottom));text-align:center;gap:14px}
+.logo{width:104px;height:104px;border-radius:26px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+h1{margin:0;font-size:1.8rem;letter-spacing:.02em}
+.tag{margin:-6px 0 4px;opacity:.9}
+.card{background:var(--paper);color:var(--ink);border-radius:18px;padding:18px;width:100%;max-width:420px;text-align:left;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.card .ml{color:var(--muted);opacity:1}
+.card h2{margin:0 0 10px;font-size:1.1rem}
+ol{margin:0;padding-left:22px}
+ol li{margin:0 0 10px}
+.btn{appearance:none;border:0;border-radius:12px;font:inherit;font-weight:700;padding:14px 18px;width:100%;max-width:420px;cursor:pointer;display:block;text-align:center;text-decoration:none}
+.btn.main{background:var(--gold);color:#2b1d00}
+.btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55)}
+.btn .ml{font-weight:400}
+.hide{display:none!important}
+#app{position:fixed;inset:0;width:100%;height:100%;border:0;background:var(--paper)}
+#splash{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:var(--g);transition:opacity .35s}
+#splash.gone{opacity:0;pointer-events:none}
+.dots{display:flex;gap:8px}.dots i{width:9px;height:9px;border-radius:50%;background:#fff;opacity:.35;animation:b 1.2s infinite}
+.dots i:nth-child(2){animation-delay:.2s}.dots i:nth-child(3){animation-delay:.4s}
+@keyframes b{0%,80%,100%{opacity:.35}40%{opacity:1}}
+#slow{max-width:340px;font-size:.95rem}
+#slow .btn{margin-top:10px}
+@media (prefers-reduced-motion:reduce){.dots i{animation:none;opacity:.8}}
+</style>
+</head>
+<body>
+
+<!-- 1. no key: the person opened the bare address -->
+<section class="screen hide" id="s-nokey">
+  <img class="logo" src="icon-192.png" alt="">
+  <h1>Murshid</h1>
+  <div class="card"><h2>This needs your personal link<span class="ml">ഇതിന് നിങ്ങളുടെ സ്വന്തം ലിങ്ക് വേണം</span></h2>
+    <p style="margin:0">Open the link your mentor sent you on WhatsApp.<span class="ml">മെന്റർ വാട്സ്ആപ്പിൽ അയച്ച ലിങ്ക് തുറക്കുക.</span></p></div>
+</section>
+
+<!-- 2. opened in the browser: offer to install -->
+<section class="screen hide" id="s-install">
+  <img class="logo" src="icon-192.png" alt="">
+  <h1>Murshid</h1>
+  <p class="tag">Your personal exam tutor<span class="ml">നിങ്ങളുടെ സ്വന്തം പരീക്ഷാ ട്യൂട്ടർ</span></p>
+  <button class="btn main hide" id="b-install" type="button">Install the app<span class="ml">ആപ്പ് ഇൻസ്റ്റാൾ ചെയ്യുക</span></button>
+  <div class="card hide" id="c-android"><h2>Put Murshid on your home screen<span class="ml">മുർഷിദ് ഹോം സ്ക്രീനിൽ ചേർക്കുക</span></h2><ol>
+    <li>Opened inside WhatsApp? Tap <b>⋮</b> and choose <b>Open in Chrome</b>.<span class="ml">വാട്സ്ആപ്പിനുള്ളിലാണോ തുറന്നത്? ⋮ തൊട്ട് Open in Chrome തിരഞ്ഞെടുക്കുക.</span></li>
+    <li>In Chrome, tap <b>⋮</b> at the top right, then <b>Add to Home screen</b> or <b>Install app</b>.<span class="ml">ക്രോമിൽ മുകളിൽ വലതുവശത്തുള്ള ⋮ തൊട്ട്, Add to Home screen അല്ലെങ്കിൽ Install app തിരഞ്ഞെടുക്കുക.</span></li>
+    <li>From now on, open Murshid from its icon.<span class="ml">ഇനി മുതൽ ഐക്കണിൽ തൊട്ട് മുർഷിദ് തുറക്കുക.</span></li></ol></div>
+  <div class="card hide" id="c-ios"><h2>Put Murshid on your home screen<span class="ml">മുർഷിദ് ഹോം സ്ക്രീനിൽ ചേർക്കുക</span></h2><ol>
+    <li>Open this link in <b>Safari</b>.<span class="ml">ഈ ലിങ്ക് Safari-യിൽ തുറക്കുക.</span></li>
+    <li>Tap <b>Share</b>, then <b>Add to Home Screen</b>.<span class="ml">Share തൊട്ട്, Add to Home Screen തിരഞ്ഞെടുക്കുക.</span></li>
+    <li>From now on, open Murshid from its icon.<span class="ml">ഇനി മുതൽ ഐക്കണിൽ തൊട്ട് മുർഷിദ് തുറക്കുക.</span></li></ol></div>
+  <div class="card hide" id="c-done"><h2>Installed<span class="ml">ഇൻസ്റ്റാൾ ചെയ്തു</span></h2>
+    <p style="margin:0">Murshid is on your home screen. Open it from there.<span class="ml">മുർഷിദ് ഹോം സ്ക്രീനിലുണ്ട്. അവിടെ നിന്ന് തുറക്കുക.</span></p></div>
+  <button class="btn ghost" id="b-open" type="button">Open without installing<span class="ml">ഇൻസ്റ്റാൾ ചെയ്യാതെ തുറക്കുക</span></button>
+</section>
+
+<!-- 3. no internet -->
+<section class="screen hide" id="s-offline">
+  <img class="logo" src="icon-192.png" alt="">
+  <h1>No internet</h1>
+  <p style="margin:0">Murshid needs internet. Connect, then try again.<span class="ml">മുർഷിദിന് ഇന്റർനെറ്റ് വേണം. കണക്റ്റ് ചെയ്ത് വീണ്ടും ശ്രമിക്കുക.</span></p>
+  <button class="btn main" type="button" onclick="location.reload()">Try again<span class="ml">വീണ്ടും ശ്രമിക്കുക</span></button>
+</section>
+
+<!-- 4. the tutor itself -->
+<div id="splash" class="hide" role="status" aria-live="polite">
+  <img class="logo" src="icon-192.png" alt="">
+  <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div>Opening your tutor…<span class="ml">ട്യൂട്ടർ തുറക്കുന്നു…</span></div>
+  <div id="slow" class="hide">Taking long? Check your internet.<span class="ml">സമയമെടുക്കുന്നോ? ഇന്റർനെറ്റ് പരിശോധിക്കുക.</span>
+    <button class="btn ghost" id="b-direct" type="button">Open directly<span class="ml">നേരിട്ട് തുറക്കുക</span></button></div>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  var EXEC = "https://script.google.com/macros/s/AKfycbxcyu01c74fc3Q_znrurZgJAOUmW3qf1GKX684I0XtIJ0JguVVQ0Ox-X5Ec4gwGoDL5Ag/exec";
+  var KEY_RE = /^[A-Za-z0-9]{24,80}$/, STORE = "murshid.k";
+  var local = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+  if (local) { var t = new URLSearchParams(location.search).get("exec"); if (t) EXEC = t; } // testing only
+
+  var $ = function (id) { return document.getElementById(id); };
+  var show = function (id) { $(id).classList.remove("hide"); };
+  var hide = function (id) { $(id).classList.add("hide"); };
+  var get = function () { try { return localStorage.getItem(STORE) || ""; } catch (e) { return ""; } };
+  var put = function (k) { try { localStorage.setItem(STORE, k); } catch (e) {} };
+
+  // the personal key arrives once, in the link's #k= part (never sent to any server), and stays on this phone
+  var m = /(?:^|[#&])k=([^&]+)/.exec(location.hash), key = "";
+  if (m && KEY_RE.test(decodeURIComponent(m[1]))) { key = decodeURIComponent(m[1]); put(key); }
+  else key = get();
+  if (location.hash) history.replaceState(null, "", location.pathname + location.search);
+
+  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(function () {});
+
+  var standalone = (window.matchMedia && matchMedia("(display-mode: standalone)").matches) || navigator.standalone === true || (local && /[?&]standalone=1/.test(location.search));
+  var ios = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  var deferred = null;
+
+  function openApp() {
+    hide("s-install");
+    if (!navigator.onLine) { show("s-offline"); return; }
+    var url = EXEC + "?k=" + encodeURIComponent(key);
+    if (ios) { location.replace(url); return; } // Safari blocks what the tutor needs inside a frame
+    show("splash");
+    var f = document.createElement("iframe");
+    f.id = "app"; f.title = "Murshid"; f.src = url;
+    f.setAttribute("allow", "clipboard-write; clipboard-read; microphone");
+    var ready = false, done = function () { if (ready) return; ready = true; $("splash").classList.add("gone"); hide("slow"); };
+    window.addEventListener("message", function (e) {
+      var o = e.origin || ""; if (e.data && e.data.murshid === "ready" && (/\.googleusercontent\.com$/.test(o) || o === "https://script.google.com" || local)) done();
+    });
+    var slow = setTimeout(function () { if (!ready) show("slow"); }, 15000);
+    $("b-direct").onclick = function () { clearTimeout(slow); location.href = url; };
+    document.body.insertBefore(f, $("splash"));
+  }
+
+  if (!key) { show("s-nokey"); return; }
+  if (standalone) { openApp(); return; }
+
+  // opened in a browser tab: offer to install first
+  show("s-install");
+  show(ios ? "c-ios" : "c-android");
+  window.addEventListener("beforeinstallprompt", function (e) {
+    e.preventDefault(); deferred = e; show("b-install");
+  });
+  $("b-install").onclick = function () {
+    if (!deferred) return;
+    deferred.prompt();
+    deferred.userChoice.then(function () { deferred = null; hide("b-install"); });
+  };
+  window.addEventListener("appinstalled", function () {
+    hide("b-install"); hide("c-android"); hide("c-ios"); show("c-done");
+  });
+  $("b-open").onclick = openApp;
+})();
+</script>
+</body>
+</html>
