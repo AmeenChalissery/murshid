@@ -152,6 +152,7 @@ ol li{margin:0 0 10px}
     document.body.insertBefore(f, $("splash"));
   }
 
+  if (ios && key && !standalone) { location.replace("ios.html?k=" + encodeURIComponent(key) + (local ? "&exec=" + encodeURIComponent(EXEC) : "")); return; }
   if (!key) { show("s-nokey"); return; }
   // straight into the tutor from the home-screen icon (installed app or shortcut);
   // the install screen only shows when someone arrives through their personal link
