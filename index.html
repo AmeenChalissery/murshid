@@ -62,7 +62,8 @@ ol li{margin:0 0 10px}
   <button class="btn main hide" id="b-install" type="button">Install the app<span class="ml">ആപ്പ് ഇൻസ്റ്റാൾ ചെയ്യുക</span></button>
   <div class="card hide" id="c-android"><h2>Put Murshid on your home screen<span class="ml">മുർഷിദ് ഹോം സ്ക്രീനിൽ ചേർക്കുക</span></h2><ol>
     <li>Opened inside WhatsApp? Tap <b>⋮</b> and choose <b>Open in Chrome</b>.<span class="ml">വാട്സ്ആപ്പിനുള്ളിലാണോ തുറന്നത്? ⋮ തൊട്ട് Open in Chrome തിരഞ്ഞെടുക്കുക.</span></li>
-    <li>In Chrome, tap <b>⋮</b> at the top right, then <b>Add to Home screen</b> or <b>Install app</b>.<span class="ml">ക്രോമിൽ മുകളിൽ വലതുവശത്തുള്ള ⋮ തൊട്ട്, Add to Home screen അല്ലെങ്കിൽ Install app തിരഞ്ഞെടുക്കുക.</span></li>
+    <li>In Chrome, tap <b>⋮</b> at the top right, then <b>Add to Home screen</b> or <b>Install app</b>.<span class="ml">ക്രോമിൽ മുകളിൽ വലതുവശത്തുള്ള ⋮ തൊട്ട്, Add to Home screen അല്ലെങ്കിൽ Install app തിരഞ്ഞെടുക്കുക.</span>
+      If it says the app can't be installed, choose <b>Add as shortcut</b>. That works too.<span class="ml">ഇൻസ്റ്റാൾ ചെയ്യാൻ പറ്റില്ലെന്ന് കാണിച്ചാൽ Add as shortcut തിരഞ്ഞെടുക്കുക. അതും മതി.</span></li>
     <li>From now on, open Murshid from its icon.<span class="ml">ഇനി മുതൽ ഐക്കണിൽ തൊട്ട് മുർഷിദ് തുറക്കുക.</span></li></ol></div>
   <div class="card hide" id="c-ios"><h2>Put Murshid on your home screen<span class="ml">മുർഷിദ് ഹോം സ്ക്രീനിൽ ചേർക്കുക</span></h2><ol>
     <li>Open this link in <b>Safari</b>.<span class="ml">ഈ ലിങ്ക് Safari-യിൽ തുറക്കുക.</span></li>
@@ -137,7 +138,9 @@ ol li{margin:0 0 10px}
   }
 
   if (!key) { show("s-nokey"); return; }
-  if (standalone) { openApp(); return; }
+  // straight into the tutor from the home-screen icon (installed app or shortcut);
+  // the install screen only shows when someone arrives through their personal link
+  if (standalone || !m) { openApp(); return; }
 
   // opened in a browser tab: offer to install first
   show("s-install");
