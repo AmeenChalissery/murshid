@@ -1,6 +1,6 @@
 // Murshid launcher: keeps the launcher screen and icons on the phone so the app opens instantly,
 // and shows a friendly message when there is no internet. The tutor itself always loads live.
-const CACHE = "murshid-launcher-v4";
+const CACHE = "murshid-launcher-v5";
 const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./favicon-96.png"];
 
 self.addEventListener("install", e => {
