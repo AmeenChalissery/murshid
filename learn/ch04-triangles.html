@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0E6B5A">
+<meta name="referrer" content="no-referrer">
+<title>Chapter 4: Triangles and Pythagoras</title>
+<link rel="icon" type="image/png" href="../favicon-96.png">
+<link rel="stylesheet" href="learn.css">
+</head>
+<body>
+<div class="top"><a href="index.html">All chapters</a><div class="t">Chapter 4 · Triangles and Pythagoras</div></div>
+<div class="wrap">
+
+<div class="hero">
+  <span class="no">CHAPTER 4</span>
+  <h1>Triangles and Pythagoras</h1>
+  <p>Triangles were 0% in your diagnostic, and the mistake was a ratio-of-angles one. This chapter is short because only four facts carry almost every question.</p>
+  <div class="meta"><span>About 1 to 2 sittings</span><span>Level: school</span><span>8 practice questions</span></div>
+</div>
+
+<div class="card">
+  <h2><span class="step">1</span>The angles add to 180°</h2>
+  <p>Every triangle, always. Draw a line through the top corner parallel to the base and the three angles line up on a straight line (180°).</p><div class="ex"><div class="q">The angles of a triangle are in the ratio 2 : 3 : 4. Find the largest.</div><ol><li>Parts: 2 + 3 + 4 = 9</li><li>One part: 180 ÷ 9 = 20°</li><li>Largest: 4 × 20 = 80°</li></ol><span class="ans">Answer: 80°</span></div><div class="slip"><b>Your diagnostic slip</b>You called this 90°. Divide 180 by the total parts first; the same parts habit as in ratios.</div>
+</div>
+
+<div class="card">
+  <h2><span class="step">2</span>The exterior angle shortcut</h2>
+  <p>Extend one side. The angle outside the triangle equals the <b>sum of the two inside angles that are not next to it.</b></p><div class="ex"><div class="q">An exterior angle is 110°. One opposite inside angle is 70°. Find the other.</div><ol><li>Exterior = sum of the two opposite angles</li><li>110 = 70 + x, so x = 40</li></ol><span class="ans">Answer: 40°</span></div>
+</div>
+
+<div class="card">
+  <h2><span class="step">3</span>Pythagoras: right triangles only</h2>
+  <p>a² + b² = c², where c is the longest side (opposite the right angle). Learn the triplets so you skip the arithmetic:</p><div class="big">3-4-5 · 5-12-13 · 8-15-17 · 7-24-25</div><p>Multiples work too: 6-8-10, 9-12-15, 10-24-26.</p><div class="ex"><div class="q">A 13 m ladder leans on a wall with its foot 5 m from the wall. How high does it reach?</div><ol><li>This is the 5-12-13 triplet</li><li>Height = 12 m</li></ol><span class="ans">Answer: 12 m</span></div>
+</div>
+
+<div class="card">
+  <h2><span class="step">4</span>Two special right triangles</h2>
+  <p>Half a square (cut along the diagonal) gives <b>45-45-90</b> with sides 1 : 1 : √2. Half an equilateral triangle gives <b>30-60-90</b> with sides 1 : √3 : 2 (short side : middle : hypotenuse).</p><div class="ex"><div class="q">The legs of a 45-45-90 triangle are 7. Find the hypotenuse.</div><ol><li>Sides are in 1 : 1 : √2</li><li>Hypotenuse = 7√2</li></ol><span class="ans">Answer: 7√2 (about 9.9)</span></div>
+</div>
+
+<div class="card">
+  <h2>Want a second explanation?</h2>
+  <p>Search YouTube for this topic, pick a short video from a channel you like, and pause often. Your own notes after watching matter more than the video.</p>
+  <a class="btn" style="color:#fff" href="https://www.youtube.com/results?search_query=pythagoras+theorem+triplets+triangle+properties+CAT" target="_blank" rel="noopener">Search YouTube for this topic</a>
+</div>
+
+<div class="card">
+  <h2>Try it yourself</h2>
+  <p>Work each one on paper first, then tap your answer. You get the reason straight away.</p>
+  <div id="quiz"></div>
+</div>
+
+<div class="card">
+  <h2>Before you close this page</h2>
+  <div class="log"><b>Mistake log (2 minutes)</b>One line per miss: what you did, and what the right idea is.</div>
+  <p>Then go back to Murshid and tick today's task.</p>
+  <div class="nav"><a class="btn ghost" style="color:#0a5446" href="ch03-averages.html">Back: Averages and percentage change</a><a class="btn" href="ch05-area-circles.html">Next: Area and circles</a></div>
+</div>
+
+</div>
+<script>
+window.CHAPTER = { id: "ch04-triangles" };
+window.QUIZ = [
+ {
+  "q": "Two angles of a triangle are 50° and 65°. What is the third?",
+  "o": [
+   "65°",
+   "55°",
+   "75°",
+   "130°"
+  ],
+  "a": 0,
+  "why": "180 − 50 − 65 = 65°."
+ },
+ {
+  "q": "The angles of a triangle are in the ratio 2 : 3 : 4. What is the largest angle?",
+  "o": [
+   "90°",
+   "60°",
+   "40°",
+   "80°"
+  ],
+  "a": 3,
+  "why": "9 parts = 180°, so 1 part = 20° and the largest is 4 × 20 = 80°."
+ },
+ {
+  "q": "An exterior angle of a triangle is 110° and one opposite inside angle is 70°. What is the other opposite angle?",
+  "o": [
+   "30°",
+   "70°",
+   "40°",
+   "110°"
+  ],
+  "a": 2,
+  "why": "Exterior = sum of the two opposite angles, so 110 − 70 = 40°."
+ },
+ {
+  "q": "The legs of a right triangle are 9 and 12. What is the hypotenuse?",
+  "o": [
+   "13",
+   "15",
+   "17",
+   "21"
+  ],
+  "a": 1,
+  "why": "9-12-15 is 3 times the 3-4-5 triplet. Check: 81 + 144 = 225 = 15²."
+ },
+ {
+  "q": "A right triangle has hypotenuse 26 and one leg 10. What is the other leg?",
+  "o": [
+   "24",
+   "16",
+   "20",
+   "22"
+  ],
+  "a": 0,
+  "why": "10-24-26 is 2 times the 5-12-13 triplet. Check: 676 − 100 = 576 = 24²."
+ },
+ {
+  "q": "A triangle has sides 6, 8 and 10. Which statement is true?",
+  "o": [
+   "It is an equilateral triangle",
+   "It is not a triangle",
+   "Its largest angle is acute",
+   "It is a right triangle"
+  ],
+  "a": 3,
+  "why": "6² + 8² = 100 = 10², so the angle opposite the 10 is exactly 90°."
+ },
+ {
+  "q": "The legs of a 45-45-90 triangle are 7. What is the hypotenuse?",
+  "o": [
+   "14",
+   "7√3",
+   "7√2",
+   "49"
+  ],
+  "a": 2,
+  "why": "Sides are in the ratio 1 : 1 : √2, so the hypotenuse is 7√2."
+ },
+ {
+  "q": "An equilateral triangle has side 10. What is its height?",
+  "o": [
+   "5",
+   "5√3",
+   "10√3",
+   "5√2"
+  ],
+  "a": 1,
+  "why": "The height cuts it into a 30-60-90 triangle with hypotenuse 10, so the short side is 5 and the height is 5√3."
+ }
+];
+</script>
+<script src="learn.js"></script>
+</body>
+</html>

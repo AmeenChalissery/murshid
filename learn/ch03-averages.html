@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0E6B5A">
+<meta name="referrer" content="no-referrer">
+<title>Chapter 3: Averages and percentage change</title>
+<link rel="icon" type="image/png" href="../favicon-96.png">
+<link rel="stylesheet" href="learn.css">
+</head>
+<body>
+<div class="top"><a href="index.html">All chapters</a><div class="t">Chapter 3 · Averages and percentage change</div></div>
+<div class="wrap">
+
+<div class="hero">
+  <span class="no">CHAPTER 3</span>
+  <h1>Averages and percentage change</h1>
+  <p>Your diagnostic slip: you used the wrong base for a percentage change. This chapter fixes that, and gives you the one trick that makes averages easy: <b>work with the total, not the average.</b></p>
+  <div class="meta"><span>About 1 to 2 sittings</span><span>Level: school</span><span>8 practice questions</span></div>
+</div>
+
+<div class="card">
+  <h2><span class="step">1</span>Average means total shared equally</h2>
+  <p>Average = total ÷ count. Flip it round and you get the useful form: <b>total = average × count.</b> Almost every average question is easier once you find the total.</p><div class="ex"><div class="q">Five numbers average 18. A sixth number is added and the average becomes 20. What is the sixth number?</div><ol><li>Old total: 5 × 18 = 90</li><li>New total: 6 × 20 = 120</li><li>Sixth number: 120 − 90 = 30</li></ol><span class="ans">Answer: 30</span></div><div class="why"><b>The habit</b>Write the total before anything else. Averages change, totals just add up.</div>
+</div>
+
+<div class="card">
+  <h2><span class="step">2</span>Weighted average: the bigger group pulls harder</h2>
+  <p>You cannot just average two averages when the groups are different sizes.</p><div class="ex"><div class="q">20 students average 60 and 30 students average 70. What is the class average?</div><ol><li>Total of group 1: 20 × 60 = 1,200</li><li>Total of group 2: 30 × 70 = 2,100</li><li>All 50 students: 3,300 ÷ 50 = 66</li></ol><span class="ans">Answer: 66, not 65</span></div><div class="why"><b>Why not 65?</b>The group of 30 is bigger, so the answer sits closer to 70 than to 60. This is exactly the idea behind mixtures later.</div>
+</div>
+
+<div class="card">
+  <h2><span class="step">3</span>Percentage change is on the OLD value</h2>
+  <p>Percentage change = (change ÷ old value) × 100. The old value is the starting point, always.</p><div class="big">80 → 100 is +25%, but 100 → 80 is −20%</div><p>Same two numbers, different base, different percentage. This was your slip in the data interpretation question.</p><div class="ex"><div class="q">A price goes from 80 to 100. By what percent did it rise?</div><ol><li>Change: 100 − 80 = 20</li><li>Divide by the old value: 20 ÷ 80 = 0.25</li><li>As a percentage: 25%</li></ol><span class="ans">Answer: 25%</span></div>
+</div>
+
+<div class="card">
+  <h2><span class="step">4</span>Successive changes multiply</h2>
+  <p>Turn each change into a multiplier: +20% is × 1.2, −30% is × 0.7. Then multiply the multipliers.</p><div class="ex"><div class="q">+25% and then −20%. What is the net change?</div><ol><li>1.25 × 0.8 = 1.00</li><li>Net change: 0%</li></ol><span class="ans">Answer: no change at all</span></div><div class="slip"><b>Do not add percentages</b>+25% and −20% does not give +5%. The second change works on a new, bigger base.</div>
+</div>
+
+<div class="card">
+  <h2>Want a second explanation?</h2>
+  <p>Search YouTube for this topic, pick a short video from a channel you like, and pause often. Your own notes after watching matter more than the video.</p>
+  <a class="btn" style="color:#fff" href="https://www.youtube.com/results?search_query=how+to+find+averages+total+method+CAT+arithmetic" target="_blank" rel="noopener">Search YouTube for this topic</a>
+</div>
+
+<div class="card">
+  <h2>Try it yourself</h2>
+  <p>Work each one on paper first, then tap your answer. You get the reason straight away.</p>
+  <div id="quiz"></div>
+</div>
+
+<div class="card">
+  <h2>Before you close this page</h2>
+  <div class="log"><b>Mistake log (2 minutes)</b>One line per miss: what you did, and what the right idea is.</div>
+  <p>Then go back to Murshid and tick today's task.</p>
+  <div class="nav"><a class="btn ghost" style="color:#0a5446" href="ch02-ratio.html">Back: Ratio and proportion</a><a class="btn" href="ch04-triangles.html">Next: Triangles and Pythagoras</a></div>
+</div>
+
+</div>
+<script>
+window.CHAPTER = { id: "ch03-averages" };
+window.QUIZ = [
+ {
+  "q": "Five numbers have an average of 18. What is their total?",
+  "o": [
+   "23",
+   "72",
+   "100",
+   "90"
+  ],
+  "a": 3,
+  "why": "Total = average × count = 18 × 5 = 90."
+ },
+ {
+  "q": "The average of 5 numbers is 18. A sixth number is added and the average becomes 20. What is the sixth number?",
+  "o": [
+   "20",
+   "28",
+   "30",
+   "38"
+  ],
+  "a": 2,
+  "why": "New total 6 × 20 = 120. Old total 5 × 18 = 90. The sixth number is 120 − 90 = 30."
+ },
+ {
+  "q": "20 students average 60 marks and 30 students average 70. What is the average of all 50?",
+  "o": [
+   "65",
+   "66",
+   "67",
+   "68"
+  ],
+  "a": 1,
+  "why": "Totals: 1,200 + 2,100 = 3,300. Divide by 50 to get 66."
+ },
+ {
+  "q": "A price rises from 80 to 100. What is the percentage increase?",
+  "o": [
+   "25%",
+   "20%",
+   "22.5%",
+   "30%"
+  ],
+  "a": 0,
+  "why": "Change 20, old value 80: 20 ÷ 80 = 25%."
+ },
+ {
+  "q": "A price falls from 100 to 80. What is the percentage decrease?",
+  "o": [
+   "25%",
+   "15%",
+   "18%",
+   "20%"
+  ],
+  "a": 3,
+  "why": "Change 20, old value 100: 20 ÷ 100 = 20%."
+ },
+ {
+  "q": "A salary rises 20% and then another 10%. What is the total rise?",
+  "o": [
+   "30%",
+   "31%",
+   "32%",
+   "33%"
+  ],
+  "a": 2,
+  "why": "1.2 × 1.1 = 1.32, so the net rise is 32%."
+ },
+ {
+  "q": "5,000 people live in a town and the population grows 10% a year. What is it after 2 years?",
+  "o": [
+   "6,000",
+   "6,050",
+   "5,500",
+   "6,100"
+  ],
+  "a": 1,
+  "why": "5,000 × 1.1 = 5,500, then × 1.1 = 6,050. The second 10% is on 5,500, not on 5,000."
+ },
+ {
+  "q": "The average of 11 numbers is 50. The average of the first six is 49 and of the last six is 52. What is the sixth number?",
+  "o": [
+   "56",
+   "50",
+   "52",
+   "54"
+  ],
+  "a": 0,
+  "why": "Total of all 11 = 550. First six + last six = 294 + 312 = 606, which counts the sixth number twice. So the sixth = 606 − 550 = 56."
+ }
+];
+</script>
+<script src="learn.js"></script>
+</body>
+</html>

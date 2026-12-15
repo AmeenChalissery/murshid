@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0E6B5A">
+<meta name="referrer" content="no-referrer">
+<title>Chapter 10: Inequalities and modulus</title>
+<link rel="icon" type="image/png" href="../favicon-96.png">
+<link rel="stylesheet" href="learn.css">
+</head>
+<body>
+<div class="top"><a href="index.html">All chapters</a><div class="t">Chapter 10 · Inequalities and modulus</div></div>
+<div class="wrap">
+
+<div class="hero">
+  <span class="no">CHAPTER 10</span>
+  <h1>Inequalities and modulus</h1>
+  <p>For modulus, <b>always draw the number line.</b> |x − a| just means the distance from a, and distance questions are easy once you can see them.</p>
+  <div class="meta"><span>About 1 to 2 sittings</span><span>Level: CAT</span><span>8 practice questions</span></div>
+</div>
+
+<div class="card">
+  <h2><span class="step">1</span>Solve it like an equation, with one trap</h2>
+  <p>Do the same to both sides. The trap: <b>multiplying or dividing by a negative flips the sign.</b></p><div class="ex"><div class="q">Solve −2x &lt; 8</div><ol><li>Divide both sides by −2</li><li>The sign flips: x &gt; −4</li></ol><span class="ans">Answer: x &gt; −4</span></div><div class="ex"><div class="q">Solve 3x − 7 &gt; 11</div><ol><li>3x &gt; 18</li><li>x &gt; 6</li></ol><span class="ans">Answer: x &gt; 6</span></div>
+</div>
+
+<div class="card">
+  <h2><span class="step">2</span>Modulus is distance</h2>
+  <p>|x − a| is the distance of x from a on the number line.</p><div class="big">|x − 3| &lt; 5 means within 5 of 3</div><p>Within 5 of 3 means from 3 − 5 to 3 + 5, so −2 &lt; x &lt; 8.</p><div class="ex"><div class="q">How many integers satisfy |x − 3| &lt; 5?</div><ol><li>−2 &lt; x &lt; 8</li><li>Integers: −1, 0, 1, 2, 3, 4, 5, 6, 7</li><li>Count: 9</li></ol><span class="ans">Answer: 9</span></div><div class="slip"><b>Strictly less than</b>−2 and 8 are NOT included because the sign is &lt;, not ≤.</div>
+</div>
+
+<div class="card">
+  <h2><span class="step">3</span>Greater than means outside</h2>
+  <p>|x| &gt; 4 means more than 4 away from 0: x &lt; −4 or x &gt; 4. Two separate pieces.</p><div class="ex"><div class="q">Solve |x − 2| = 5</div><ol><li>x − 2 = 5 or x − 2 = −5</li><li>x = 7 or x = −3</li></ol><span class="ans">Answer: x = 7 or −3</span></div>
+</div>
+
+<div class="card">
+  <h2>Want a second explanation?</h2>
+  <p>Search YouTube for this topic, pick a short video from a channel you like, and pause often. Your own notes after watching matter more than the video.</p>
+  <a class="btn" style="color:#fff" href="https://www.youtube.com/results?search_query=modulus+inequalities+number+line+CAT+quant" target="_blank" rel="noopener">Search YouTube for this topic</a>
+</div>
+
+<div class="card">
+  <h2>Try it yourself</h2>
+  <p>Work each one on paper first, then tap your answer. You get the reason straight away.</p>
+  <div id="quiz"></div>
+</div>
+
+<div class="card">
+  <h2>Before you close this page</h2>
+  <div class="log"><b>Mistake log (2 minutes)</b>One line per miss: what you did, and what the right idea is.</div>
+  <p>Then go back to Murshid and tick today's task.</p>
+  <div class="nav"><a class="btn ghost" style="color:#0a5446" href="ch09-quadratics.html">Back: Quadratic equations</a><a class="btn" href="ch11-progressions.html">Next: Progressions</a></div>
+</div>
+
+</div>
+<script>
+window.CHAPTER = { id: "ch10-inequalities" };
+window.QUIZ = [
+ {
+  "q": "Solve 3x − 7 > 11.",
+  "o": [
+   "x > 4",
+   "x < 6",
+   "x > 6",
+   "x > 18"
+  ],
+  "a": 2,
+  "why": "3x > 18, so x > 6."
+ },
+ {
+  "q": "Solve −2x < 8.",
+  "o": [
+   "x < −4",
+   "x > −4",
+   "x < 4",
+   "x > 4"
+  ],
+  "a": 1,
+  "why": "Dividing by −2 flips the sign: x > −4."
+ },
+ {
+  "q": "How many integers satisfy |x − 3| < 5?",
+  "o": [
+   "9",
+   "8",
+   "10",
+   "11"
+  ],
+  "a": 0,
+  "why": "−2 < x < 8, so −1 to 7, which is 9 integers."
+ },
+ {
+  "q": "What is the sum of the solutions of |x − 2| = 5?",
+  "o": [
+   "14",
+   "10",
+   "−4",
+   "4"
+  ],
+  "a": 3,
+  "why": "x = 7 or −3, and 7 + (−3) = 4."
+ },
+ {
+  "q": "Which values satisfy |x| > 4?",
+  "o": [
+   "−4 < x < 4",
+   "x > 4 only",
+   "x < −4 or x > 4",
+   "x < 4"
+  ],
+  "a": 2,
+  "why": "More than 4 away from 0 means either side beyond ±4."
+ },
+ {
+  "q": "Solve |2x − 1| ≤ 7.",
+  "o": [
+   "−4 ≤ x ≤ 3",
+   "−3 ≤ x ≤ 4",
+   "x ≤ 4",
+   "−3 < x < 4"
+  ],
+  "a": 1,
+  "why": "−7 ≤ 2x − 1 ≤ 7, so −6 ≤ 2x ≤ 8, so −3 ≤ x ≤ 4."
+ },
+ {
+  "q": "What is the largest integer that satisfies 5x + 3 < 28?",
+  "o": [
+   "4",
+   "5",
+   "6",
+   "3"
+  ],
+  "a": 0,
+  "why": "5x < 25, so x < 5 and the largest integer is 4."
+ },
+ {
+  "q": "What is the smallest integer that satisfies 4x − 9 ≥ 15?",
+  "o": [
+   "5",
+   "7",
+   "24",
+   "6"
+  ],
+  "a": 3,
+  "why": "4x ≥ 24, so x ≥ 6 and the smallest integer is 6."
+ }
+];
+</script>
+<script src="learn.js"></script>
+</body>
+</html>

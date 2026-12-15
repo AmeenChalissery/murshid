@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0E6B5A">
+<meta name="referrer" content="no-referrer">
+<title>Chapter 7: Mixtures and alligation</title>
+<link rel="icon" type="image/png" href="../favicon-96.png">
+<link rel="stylesheet" href="learn.css">
+</head>
+<body>
+<div class="top"><a href="index.html">All chapters</a><div class="t">Chapter 7 · Mixtures and alligation</div></div>
+<div class="wrap">
+
+<div class="hero">
+  <span class="no">CHAPTER 7</span>
+  <h1>Mixtures and alligation</h1>
+  <p>Your mixture slip was a sign you had not yet seen mixtures as <b>weighted averages.</b> Once you do, this whole topic is a few lines each.</p>
+  <div class="meta"><span>About 1 to 2 sittings</span><span>Level: CAT</span><span>8 practice questions</span></div>
+</div>
+
+<div class="card">
+  <h2><span class="step">1</span>A mixture is a weighted average</h2>
+  <div class="ex"><div class="q">2 kg of rice at ₹40 per kg is mixed with 3 kg at ₹60 per kg. What is the price per kg of the mix?</div><ol><li>Total cost: 2 × 40 + 3 × 60 = 80 + 180 = 260</li><li>Total weight: 5 kg</li><li>Price per kg: 260 ÷ 5 = ₹52</li></ol><span class="ans">Answer: ₹52</span></div><div class="why"><b>Why not 50?</b>More of the dearer rice goes in, so the mix is closer to 60 than to 40. Same pull as the class average in Chapter 3.</div>
+</div>
+
+<div class="card">
+  <h2><span class="step">2</span>The milk question from your diagnostic</h2>
+  <div class="ex"><div class="q">A 20 L mixture has 25% milk. How much milk must be added to make it 40% milk?</div><ol><li>Milk now: 25% of 20 = 5 L</li><li>After adding m litres: (5 + m) ÷ (20 + m) = 0.4</li><li>5 + m = 8 + 0.4m, so 0.6m = 3</li><li>m = 5 L</li></ol><span class="ans">Answer: 5 L</span></div><div class="slip"><b>What went wrong</b>Adding milk also raises the total. The new total is 20 + m, not 20. That is why the equation has m on both sides.</div>
+</div>
+
+<div class="card">
+  <h2><span class="step">3</span>The alligation cross</h2>
+  <p>To mix two things to a target, subtract the target from each end, crosswise. The two differences give the ratio.</p><div class="ex"><div class="q">In what ratio should ₹30 and ₹50 per kg tea be mixed to sell the blend at ₹42 per kg?</div><ol><li>Dear is 50, target is 42: distance 8 (this goes with the cheap tea)</li><li>Cheap is 30, target is 42: distance 12 (this goes with the dear tea)</li><li>Cheap : dear = 8 : 12 = 2 : 3</li></ol><span class="ans">Answer: 2 : 3</span></div><div class="why"><b>Why it works</b>The blend sits closer to the ingredient you use more of. 42 is nearer 50 than 30, so you use more of the dear tea. Check: (2 × 30 + 3 × 50) ÷ 5 = 42.</div>
+</div>
+
+<div class="card">
+  <h2><span class="step">4</span>Replacing part of a mixture</h2>
+  <div class="ex"><div class="q">A vessel has 10 L of pure milk. 2 L is removed and replaced with water. How much milk is left?</div><ol><li>Milk fraction removed: 2 ÷ 10 = 1/5</li><li>Milk left: 10 × 4/5 = 8 L</li></ol><span class="ans">Answer: 8 L</span></div>
+</div>
+
+<div class="card">
+  <h2>Want a second explanation?</h2>
+  <p>Search YouTube for this topic, pick a short video from a channel you like, and pause often. Your own notes after watching matter more than the video.</p>
+  <a class="btn" style="color:#fff" href="https://www.youtube.com/results?search_query=alligation+method+mixtures+CAT+quant" target="_blank" rel="noopener">Search YouTube for this topic</a>
+</div>
+
+<div class="card">
+  <h2>Try it yourself</h2>
+  <p>Work each one on paper first, then tap your answer. You get the reason straight away.</p>
+  <div id="quiz"></div>
+</div>
+
+<div class="card">
+  <h2>Before you close this page</h2>
+  <div class="log"><b>Mistake log (2 minutes)</b>One line per miss: what you did, and what the right idea is.</div>
+  <p>Then go back to Murshid and tick today's task.</p>
+  <div class="nav"><a class="btn ghost" style="color:#0a5446" href="ch06-profit-loss.html">Back: Profit, loss and discount</a><a class="btn" href="ch08-time-work.html">Next: Time and work</a></div>
+</div>
+
+</div>
+<script>
+window.CHAPTER = { id: "ch07-mixtures" };
+window.QUIZ = [
+ {
+  "q": "2 kg of rice at ₹40 per kg is mixed with 3 kg at ₹60 per kg. What is the price per kg of the mix?",
+  "o": [
+   "₹50",
+   "₹48",
+   "₹54",
+   "₹52"
+  ],
+  "a": 3,
+  "why": "Total cost 80 + 180 = 260 for 5 kg, which is ₹52 per kg."
+ },
+ {
+  "q": "In what ratio should ₹30 and ₹50 per kg tea be mixed to get a blend worth ₹42 per kg?",
+  "o": [
+   "3 : 2",
+   "1 : 1",
+   "2 : 3",
+   "1 : 2"
+  ],
+  "a": 2,
+  "why": "Cheap : dear = (50 − 42) : (42 − 30) = 8 : 12 = 2 : 3. Check: (2×30 + 3×50) ÷ 5 = 42."
+ },
+ {
+  "q": "A 20 L mixture is 25% milk. How many litres of milk must be added to make it 40% milk?",
+  "o": [
+   "4 L",
+   "5 L",
+   "6 L",
+   "8 L"
+  ],
+  "a": 1,
+  "why": "(5 + m) ÷ (20 + m) = 0.4 gives 0.6m = 3, so m = 5."
+ },
+ {
+  "q": "A vessel holds 10 L of pure milk. 2 L is removed and replaced with water. How much milk is left?",
+  "o": [
+   "8 L",
+   "2 L",
+   "9 L",
+   "6 L"
+  ],
+  "a": 0,
+  "why": "Milk fraction left is 8/10, so 8 L of milk remain."
+ },
+ {
+  "q": "5 L of 40% alcohol is mixed with 5 L of 20% alcohol. What is the strength of the mix?",
+  "o": [
+   "25%",
+   "28%",
+   "60%",
+   "30%"
+  ],
+  "a": 3,
+  "why": "Alcohol: 2 L + 1 L = 3 L in 10 L, which is 30%."
+ },
+ {
+  "q": "In what ratio should 10% and 40% solutions be mixed to get 25%?",
+  "o": [
+   "2 : 1",
+   "1 : 2",
+   "1 : 1",
+   "3 : 2"
+  ],
+  "a": 2,
+  "why": "(40 − 25) : (25 − 10) = 15 : 15 = 1 : 1. The target is exactly in the middle."
+ },
+ {
+  "q": "A 30 L mixture is 20% water. How many litres of milk must be added to make the water 10%?",
+  "o": [
+   "15 L",
+   "30 L",
+   "20 L",
+   "10 L"
+  ],
+  "a": 1,
+  "why": "Water stays at 6 L. 6 ÷ (30 + m) = 0.1 gives 30 + m = 60, so m = 30."
+ },
+ {
+  "q": "A 20 L mixture of milk and water is 3 : 1. How much water must be added to make it 1 : 1?",
+  "o": [
+   "10 L",
+   "5 L",
+   "15 L",
+   "20 L"
+  ],
+  "a": 0,
+  "why": "Milk 15 L, water 5 L. For 1 : 1 the water must be 15 L, so add 10 L."
+ }
+];
+</script>
+<script src="learn.js"></script>
+</body>
+</html>

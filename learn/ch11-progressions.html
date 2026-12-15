@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0E6B5A">
+<meta name="referrer" content="no-referrer">
+<title>Chapter 11: Progressions</title>
+<link rel="icon" type="image/png" href="../favicon-96.png">
+<link rel="stylesheet" href="learn.css">
+</head>
+<body>
+<div class="top"><a href="index.html">All chapters</a><div class="t">Chapter 11 · Progressions</div></div>
+<div class="wrap">
+
+<div class="hero">
+  <span class="no">CHAPTER 11</span>
+  <h1>Progressions</h1>
+  <p>Two kinds. <b>Arithmetic (AP)</b> adds the same amount each step. <b>Geometric (GP)</b> multiplies by the same amount. Learn the n-th term and the sum for each.</p>
+  <div class="meta"><span>About 1 to 2 sittings</span><span>Level: CAT</span><span>8 practice questions</span></div>
+</div>
+
+<div class="card">
+  <h2><span class="step">1</span>Arithmetic progression (AP)</h2>
+  <p>First term a, difference d. The n-th term is a + (n − 1)d. The sum of n terms is n/2 × [2a + (n − 1)d].</p><div class="ex"><div class="q">Find the 10th term of 3, 7, 11, ...</div><ol><li>a = 3, d = 4</li><li>10th term = 3 + 9 × 4 = 39</li></ol><span class="ans">Answer: 39</span></div><div class="why"><b>A picture for the sum</b>1 + 2 + ... + 20: pair the first with the last (21), the second with the second last (21) and so on. 10 pairs of 21 = 210.</div>
+</div>
+
+<div class="card">
+  <h2><span class="step">2</span>Counting terms</h2>
+  <div class="ex"><div class="q">How many terms are in 7, 11, 15, ..., 75?</div><ol><li>Last − first = 75 − 7 = 68</li><li>Divide by the difference: 68 ÷ 4 = 17</li><li>Add 1 (both ends count): 18</li></ol><span class="ans">Answer: 18 terms</span></div><div class="slip"><b>The classic slip</b>Forgetting the + 1. From 7 to 75 you take 17 steps but see 18 numbers.</div>
+</div>
+
+<div class="card">
+  <h2><span class="step">3</span>Geometric progression (GP)</h2>
+  <p>First term a, ratio r. The n-th term is ar<sup>n−1</sup>. The sum of n terms is a(r<sup>n</sup> − 1) ÷ (r − 1).</p><div class="ex"><div class="q">Find the 6th term of 2, 6, 18, ...</div><ol><li>a = 2, r = 3</li><li>6th term = 2 × 3⁵ = 2 × 243 = 486</li></ol><span class="ans">Answer: 486</span></div>
+</div>
+
+<div class="card">
+  <h2><span class="step">4</span>Infinite GP, and odd numbers</h2>
+  <p>If −1 &lt; r &lt; 1 the infinite sum is a ÷ (1 − r). So 1 + 1/2 + 1/4 + ... = 1 ÷ (1/2) = 2.</p><p>The sum of the first n odd numbers is n². Each new odd number turns one square into the next square.</p>
+</div>
+
+<div class="card">
+  <h2>Want a second explanation?</h2>
+  <p>Search YouTube for this topic, pick a short video from a channel you like, and pause often. Your own notes after watching matter more than the video.</p>
+  <a class="btn" style="color:#fff" href="https://www.youtube.com/results?search_query=arithmetic+progression+geometric+progression+CAT" target="_blank" rel="noopener">Search YouTube for this topic</a>
+</div>
+
+<div class="card">
+  <h2>Try it yourself</h2>
+  <p>Work each one on paper first, then tap your answer. You get the reason straight away.</p>
+  <div id="quiz"></div>
+</div>
+
+<div class="card">
+  <h2>Before you close this page</h2>
+  <div class="log"><b>Mistake log (2 minutes)</b>One line per miss: what you did, and what the right idea is.</div>
+  <p>Then go back to Murshid and tick today's task.</p>
+  <div class="nav"><a class="btn ghost" style="color:#0a5446" href="ch10-inequalities.html">Back: Inequalities and modulus</a><a class="btn" href="ch12-remainders.html">Next: Remainders and unit digits</a></div>
+</div>
+
+</div>
+<script>
+window.CHAPTER = { id: "ch11-progressions" };
+window.QUIZ = [
+ {
+  "q": "What is the 10th term of 3, 7, 11, ...?",
+  "o": [
+   "43",
+   "37",
+   "40",
+   "39"
+  ],
+  "a": 3,
+  "why": "a = 3, d = 4: 3 + 9 × 4 = 39."
+ },
+ {
+  "q": "What is the sum of the first 20 natural numbers?",
+  "o": [
+   "200",
+   "420",
+   "210",
+   "190"
+  ],
+  "a": 2,
+  "why": "20/2 × (1 + 20) = 10 × 21 = 210."
+ },
+ {
+  "q": "What is the sum of the first 10 terms of 5, 8, 11, ...?",
+  "o": [
+   "150",
+   "185",
+   "170",
+   "230"
+  ],
+  "a": 1,
+  "why": "n/2 × [2a + (n−1)d] = 5 × [10 + 27] = 185."
+ },
+ {
+  "q": "What is the 6th term of the GP 2, 6, 18, ...?",
+  "o": [
+   "486",
+   "162",
+   "1,458",
+   "54"
+  ],
+  "a": 0,
+  "why": "2 × 3⁵ = 486."
+ },
+ {
+  "q": "What is the sum of the first 5 terms of 1, 2, 4, 8, ...?",
+  "o": [
+   "32",
+   "30",
+   "15",
+   "31"
+  ],
+  "a": 3,
+  "why": "1 + 2 + 4 + 8 + 16 = 31."
+ },
+ {
+  "q": "What is the sum of the infinite series 1 + 1/2 + 1/4 + ...?",
+  "o": [
+   "1.5",
+   "Infinite",
+   "2",
+   "3"
+  ],
+  "a": 2,
+  "why": "a ÷ (1 − r) = 1 ÷ (1/2) = 2."
+ },
+ {
+  "q": "What is the sum of the first 12 odd numbers?",
+  "o": [
+   "156",
+   "144",
+   "132",
+   "24"
+  ],
+  "a": 1,
+  "why": "The sum of the first n odd numbers is n², so 12² = 144."
+ },
+ {
+  "q": "How many terms are in 7, 11, 15, ..., 75?",
+  "o": [
+   "18",
+   "17",
+   "19",
+   "16"
+  ],
+  "a": 0,
+  "why": "(75 − 7) ÷ 4 + 1 = 17 + 1 = 18."
+ }
+];
+</script>
+<script src="learn.js"></script>
+</body>
+</html>

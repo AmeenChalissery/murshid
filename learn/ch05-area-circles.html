@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0E6B5A">
+<meta name="referrer" content="no-referrer">
+<title>Chapter 5: Area and circles</title>
+<link rel="icon" type="image/png" href="../favicon-96.png">
+<link rel="stylesheet" href="learn.css">
+</head>
+<body>
+<div class="top"><a href="index.html">All chapters</a><div class="t">Chapter 5 · Area and circles</div></div>
+<div class="wrap">
+
+<div class="hero">
+  <span class="no">CHAPTER 5</span>
+  <h1>Area and circles</h1>
+  <p>Area questions are mostly <b>remembering five formulas and knowing why they work.</b> The second half shows how areas scale, which CAT loves to test.</p>
+  <div class="meta"><span>About 1 to 2 sittings</span><span>Level: school</span><span>9 practice questions</span></div>
+</div>
+
+<div class="card">
+  <h2><span class="step">1</span>Rectangle, parallelogram, triangle, trapezium</h2>
+  <p>Rectangle: length × breadth. Parallelogram: base × height (a slanted rectangle). Triangle: <b>½ × base × height</b> (half a rectangle). Trapezium: <b>½ × (sum of parallel sides) × height.</b></p><div class="ex"><div class="q">A trapezium has parallel sides 8 and 12 and height 5. Find its area.</div><ol><li>½ × (8 + 12) × 5</li><li>= ½ × 20 × 5 = 50</li></ol><span class="ans">Answer: 50 square units</span></div><div class="why"><b>Height means straight up</b>The height is the perpendicular distance, not the slanted side.</div>
+</div>
+
+<div class="card">
+  <h2><span class="step">2</span>Circles: 2πr and πr²</h2>
+  <p>Circumference = 2πr. Area = πr². Use π = 22/7 when the radius is a multiple of 7.</p><div class="ex"><div class="q">A circle has radius 7. Find the circumference and the area.</div><ol><li>Circumference: 2 × 22/7 × 7 = 44</li><li>Area: 22/7 × 7 × 7 = 154</li></ol><span class="ans">Answer: 44 and 154</span></div><div class="why"><b>Why πr²</b>Unroll the circle into rings, lay them flat and you get a triangle with base 2πr and height r. Area = ½ × 2πr × r = πr².</div>
+</div>
+
+<div class="card">
+  <h2><span class="step">3</span>Perimeter and area from each other</h2>
+  <div class="ex"><div class="q">A rectangle has perimeter 36 and length 10. Find its area.</div><ol><li>Length + breadth = 36 ÷ 2 = 18</li><li>Breadth = 18 − 10 = 8</li><li>Area = 10 × 8 = 80</li></ol><span class="ans">Answer: 80</span></div>
+</div>
+
+<div class="card">
+  <h2><span class="step">4</span>Similar shapes: area goes with the square</h2>
+  <p>If the sides are in ratio k, the areas are in ratio <b>k²</b>. Double the sides, four times the area. Triple the sides, nine times.</p><div class="ex"><div class="q">Two similar triangles have sides in the ratio 2 : 3. Find the ratio of their areas.</div><ol><li>Square the side ratio: 2² : 3²</li><li>= 4 : 9</li></ol><span class="ans">Answer: 4 : 9</span></div>
+</div>
+
+<div class="card">
+  <h2>Want a second explanation?</h2>
+  <p>Search YouTube for this topic, pick a short video from a channel you like, and pause often. Your own notes after watching matter more than the video.</p>
+  <a class="btn" style="color:#fff" href="https://www.youtube.com/results?search_query=area+of+trapezium+circle+formulas+CAT+geometry" target="_blank" rel="noopener">Search YouTube for this topic</a>
+</div>
+
+<div class="card">
+  <h2>Try it yourself</h2>
+  <p>Work each one on paper first, then tap your answer. You get the reason straight away.</p>
+  <div id="quiz"></div>
+</div>
+
+<div class="card">
+  <h2>Before you close this page</h2>
+  <div class="log"><b>Mistake log (2 minutes)</b>One line per miss: what you did, and what the right idea is.</div>
+  <p>Then go back to Murshid and tick today's task.</p>
+  <div class="nav"><a class="btn ghost" style="color:#0a5446" href="ch04-triangles.html">Back: Triangles and Pythagoras</a><a class="btn" href="ch06-profit-loss.html">Next: Profit, loss and discount</a></div>
+</div>
+
+</div>
+<script>
+window.CHAPTER = { id: "ch05-area-circles" };
+window.QUIZ = [
+ {
+  "q": "A triangle has base 10 and height 6. What is its area?",
+  "o": [
+   "60",
+   "30",
+   "16",
+   "36"
+  ],
+  "a": 1,
+  "why": "½ × 10 × 6 = 30."
+ },
+ {
+  "q": "A trapezium has parallel sides 8 and 12 and height 5. What is its area?",
+  "o": [
+   "50",
+   "100",
+   "40",
+   "60"
+  ],
+  "a": 0,
+  "why": "½ × (8 + 12) × 5 = 50."
+ },
+ {
+  "q": "A circle has radius 14. What is its area? (Use π = 22/7.)",
+  "o": [
+   "88",
+   "308",
+   "154",
+   "616"
+  ],
+  "a": 3,
+  "why": "22/7 × 14 × 14 = 22 × 2 × 14 = 616."
+ },
+ {
+  "q": "A circle has radius 21. What is its circumference? (Use π = 22/7.)",
+  "o": [
+   "66",
+   "462",
+   "132",
+   "1,386"
+  ],
+  "a": 2,
+  "why": "2 × 22/7 × 21 = 2 × 22 × 3 = 132."
+ },
+ {
+  "q": "A rectangle has perimeter 36 and length 10. What is its area?",
+  "o": [
+   "72",
+   "80",
+   "90",
+   "100"
+  ],
+  "a": 1,
+  "why": "Length + breadth = 18, so breadth = 8. Area = 10 × 8 = 80."
+ },
+ {
+  "q": "The area of a square is 144. What is its perimeter?",
+  "o": [
+   "48",
+   "12",
+   "36",
+   "144"
+  ],
+  "a": 0,
+  "why": "Side = 12, perimeter = 4 × 12 = 48."
+ },
+ {
+  "q": "Two similar triangles have sides in the ratio 1 : 3. What is the ratio of their areas?",
+  "o": [
+   "1 : 3",
+   "1 : 6",
+   "1 : 27",
+   "1 : 9"
+  ],
+  "a": 3,
+  "why": "Areas go with the square of the side ratio: 1² : 3² = 1 : 9."
+ },
+ {
+  "q": "A circle has circumference 44. What is its radius? (Use π = 22/7.)",
+  "o": [
+   "14",
+   "22",
+   "7",
+   "3.5"
+  ],
+  "a": 2,
+  "why": "2 × 22/7 × r = 44, so r = 44 × 7 ÷ 44 = 7."
+ },
+ {
+  "q": "A triangle has area 24 and base 8. What is its height?",
+  "o": [
+   "3",
+   "6",
+   "12",
+   "8"
+  ],
+  "a": 1,
+  "why": "½ × 8 × h = 24, so 4h = 24 and h = 6."
+ }
+];
+</script>
+<script src="learn.js"></script>
+</body>
+</html>

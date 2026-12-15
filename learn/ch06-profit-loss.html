@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0E6B5A">
+<meta name="referrer" content="no-referrer">
+<title>Chapter 6: Profit, loss and discount</title>
+<link rel="icon" type="image/png" href="../favicon-96.png">
+<link rel="stylesheet" href="learn.css">
+</head>
+<body>
+<div class="top"><a href="index.html">All chapters</a><div class="t">Chapter 6 · Profit, loss and discount</div></div>
+<div class="wrap">
+
+<div class="hero">
+  <span class="no">CHAPTER 6</span>
+  <h1>Profit, loss and discount</h1>
+  <p>You missed the profit question in the diagnostic. The cure is one trick: <b>call the cost 100.</b> Then every step is easy arithmetic.</p>
+  <div class="meta"><span>About 1 to 2 sittings</span><span>Level: CAT</span><span>8 practice questions</span></div>
+</div>
+
+<div class="card">
+  <h2><span class="step">1</span>Profit and loss are on the cost</h2>
+  <p>Profit % = (profit ÷ cost price) × 100. Selling price = cost price + profit.</p><div class="ex"><div class="q">Cost price ₹200, selling price ₹250. Find the profit percent.</div><ol><li>Profit: 250 − 200 = 50</li><li>50 ÷ 200 = 25%</li></ol><span class="ans">Answer: 25%</span></div><div class="why"><b>Which base?</b>Profit and loss use the cost price. Discount uses the marked price. Mixing these is the classic mistake.</div>
+</div>
+
+<div class="card">
+  <h2><span class="step">2</span>The cost = 100 trick</h2>
+  <div class="ex"><div class="q">A shopkeeper marks goods 40% above cost, then gives 25% off. Find his profit percent.</div><ol><li>Cost = 100, so marked price = 140</li><li>25% off 140 = 105 (that is 140 × 0.75)</li><li>Selling price 105 against cost 100: profit 5%</li></ol><span class="ans">Answer: 5%</span></div><div class="slip"><b>The one you missed</b>Do not subtract 25 from 40 and get 15. The discount is on the marked price (140), not on the cost (100).</div>
+</div>
+
+<div class="card">
+  <h2><span class="step">3</span>Discount is on the marked price</h2>
+  <div class="ex"><div class="q">Marked price ₹500, discount 20%. Find the selling price.</div><ol><li>20% of 500 = 100</li><li>500 − 100 = ₹400</li></ol><span class="ans">Answer: ₹400</span></div><p>Shortcut: selling price = marked price × (1 − discount). Here 500 × 0.8 = 400.</p>
+</div>
+
+<div class="card">
+  <h2><span class="step">4</span>Successive discounts multiply</h2>
+  <p>20% off and then 10% off is not 30% off. Multiply: 0.8 × 0.9 = 0.72, so the total discount is 28%.</p><div class="ex"><div class="q">Two successive discounts of 10% each. Find the single equal discount.</div><ol><li>0.9 × 0.9 = 0.81</li><li>Discount = 1 − 0.81 = 19%</li></ol><span class="ans">Answer: 19%</span></div>
+</div>
+
+<div class="card">
+  <h2>Want a second explanation?</h2>
+  <p>Search YouTube for this topic, pick a short video from a channel you like, and pause often. Your own notes after watching matter more than the video.</p>
+  <a class="btn" style="color:#fff" href="https://www.youtube.com/results?search_query=profit+and+loss+discount+CAT+arithmetic+tricks" target="_blank" rel="noopener">Search YouTube for this topic</a>
+</div>
+
+<div class="card">
+  <h2>Try it yourself</h2>
+  <p>Work each one on paper first, then tap your answer. You get the reason straight away.</p>
+  <div id="quiz"></div>
+</div>
+
+<div class="card">
+  <h2>Before you close this page</h2>
+  <div class="log"><b>Mistake log (2 minutes)</b>One line per miss: what you did, and what the right idea is.</div>
+  <p>Then go back to Murshid and tick today's task.</p>
+  <div class="nav"><a class="btn ghost" style="color:#0a5446" href="ch05-area-circles.html">Back: Area and circles</a><a class="btn" href="ch07-mixtures.html">Next: Mixtures and alligation</a></div>
+</div>
+
+</div>
+<script>
+window.CHAPTER = { id: "ch06-profit-loss" };
+window.QUIZ = [
+ {
+  "q": "Cost price ₹200, selling price ₹250. What is the profit percent?",
+  "o": [
+   "20%",
+   "50%",
+   "25%",
+   "10%"
+  ],
+  "a": 2,
+  "why": "Profit 50 on cost 200 = 25%."
+ },
+ {
+  "q": "Cost price ₹120, selling price ₹90. What is the loss percent?",
+  "o": [
+   "30%",
+   "25%",
+   "20%",
+   "33.3%"
+  ],
+  "a": 1,
+  "why": "Loss 30 on cost 120 = 25%."
+ },
+ {
+  "q": "Marked price ₹500 with a 20% discount. What is the selling price?",
+  "o": [
+   "₹400",
+   "₹480",
+   "₹420",
+   "₹380"
+  ],
+  "a": 0,
+  "why": "500 × 0.8 = ₹400."
+ },
+ {
+  "q": "Goods are marked 40% above cost and sold at a 25% discount. What is the profit percent?",
+  "o": [
+   "15%",
+   "10%",
+   "0%",
+   "5%"
+  ],
+  "a": 3,
+  "why": "Cost 100, marked 140, sold 140 × 0.75 = 105. Profit 5%."
+ },
+ {
+  "q": "A shopkeeper marks goods 50% above cost and gives a 20% discount. What is his profit percent?",
+  "o": [
+   "30%",
+   "25%",
+   "20%",
+   "10%"
+  ],
+  "a": 2,
+  "why": "Cost 100, marked 150, sold 150 × 0.8 = 120. Profit 20%."
+ },
+ {
+  "q": "Two successive discounts of 20% and 10%. What single discount is equal?",
+  "o": [
+   "30%",
+   "28%",
+   "25%",
+   "27%"
+  ],
+  "a": 1,
+  "why": "0.8 × 0.9 = 0.72, so the discount is 28%."
+ },
+ {
+  "q": "An item is sold at a 20% profit for ₹600. What was its cost price?",
+  "o": [
+   "₹500",
+   "₹480",
+   "₹520",
+   "₹720"
+  ],
+  "a": 0,
+  "why": "Selling price = 1.2 × cost, so cost = 600 ÷ 1.2 = ₹500."
+ },
+ {
+  "q": "An item is sold at a 25% loss for ₹450. What was its cost price?",
+  "o": [
+   "₹562.50",
+   "₹337.50",
+   "₹675",
+   "₹600"
+  ],
+  "a": 3,
+  "why": "Selling price = 0.75 × cost, so cost = 450 ÷ 0.75 = ₹600."
+ }
+];
+</script>
+<script src="learn.js"></script>
+</body>
+</html>

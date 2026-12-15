@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0E6B5A">
+<meta name="referrer" content="no-referrer">
+<title>Chapter 13: Counting and probability</title>
+<link rel="icon" type="image/png" href="../favicon-96.png">
+<link rel="stylesheet" href="learn.css">
+</head>
+<body>
+<div class="top"><a href="index.html">All chapters</a><div class="t">Chapter 13 · Counting and probability</div></div>
+<div class="wrap">
+
+<div class="hero">
+  <span class="no">CHAPTER 13</span>
+  <h1>Counting and probability</h1>
+  <p>The core move is <b>multiply the number of choices at each step.</b> Then you only need to know when order matters and when it does not.</p>
+  <div class="meta"><span>About 1 to 2 sittings</span><span>Level: CAT</span><span>9 practice questions</span></div>
+</div>
+
+<div class="card">
+  <h2><span class="step">1</span>Multiply the choices</h2>
+  <div class="ex"><div class="q">You have 3 shirts and 4 trousers. How many different outfits?</div><ol><li>Choose a shirt: 3 ways</li><li>Choose trousers: 4 ways</li><li>Total: 3 × 4 = 12</li></ol><span class="ans">Answer: 12</span></div>
+</div>
+
+<div class="card">
+  <h2><span class="step">2</span>Order matters: arrangements</h2>
+  <p>Arrange 5 people in a row: 5 choices for the first place, 4 for the second, and so on: 5 × 4 × 3 × 2 × 1 = 120. This is written 5!.</p><div class="ex"><div class="q">A president and a secretary are chosen from 5 people. How many ways?</div><ol><li>President: 5 choices</li><li>Secretary: 4 choices left</li><li>5 × 4 = 20</li></ol><span class="ans">Answer: 20</span></div>
+</div>
+
+<div class="card">
+  <h2><span class="step">3</span>Order does not matter: selections</h2>
+  <p>Choose 3 people out of 7 for a team. Picking A, B, C is the same team as C, B, A. Count it as an arrangement (7 × 6 × 5 = 210) and divide by the 3! = 6 ways to order the same three.</p><div class="ex"><div class="q">Choose 3 from 7.</div><ol><li>7 × 6 × 5 = 210 ordered ways</li><li>Divide by 3 × 2 × 1 = 6</li><li>210 ÷ 6 = 35</li></ol><span class="ans">Answer: 35</span></div><div class="why"><b>The test</b>Ask: is the order of picking important? A queue, a code, a medal ceremony: yes. A committee, a hand of cards: no.</div>
+</div>
+
+<div class="card">
+  <h2><span class="step">4</span>Probability</h2>
+  <p>Probability = favourable outcomes ÷ total outcomes.</p><div class="ex"><div class="q">Two dice are thrown. What is the probability that the sum is 7?</div><ol><li>Total outcomes: 6 × 6 = 36</li><li>Sum 7: (1,6) (2,5) (3,4) (4,3) (5,2) (6,1), which is 6</li><li>6 ÷ 36 = 1/6</li></ol><span class="ans">Answer: 1/6</span></div>
+</div>
+
+<div class="card">
+  <h2>Want a second explanation?</h2>
+  <p>Search YouTube for this topic, pick a short video from a channel you like, and pause often. Your own notes after watching matter more than the video.</p>
+  <a class="btn" style="color:#fff" href="https://www.youtube.com/results?search_query=permutations+combinations+probability+CAT+basics" target="_blank" rel="noopener">Search YouTube for this topic</a>
+</div>
+
+<div class="card">
+  <h2>Try it yourself</h2>
+  <p>Work each one on paper first, then tap your answer. You get the reason straight away.</p>
+  <div id="quiz"></div>
+</div>
+
+<div class="card">
+  <h2>Before you close this page</h2>
+  <div class="log"><b>Mistake log (2 minutes)</b>One line per miss: what you did, and what the right idea is.</div>
+  <p>Then go back to Murshid and tick today's task.</p>
+  <div class="nav"><a class="btn ghost" style="color:#0a5446" href="ch12-remainders.html">Back: Remainders and unit digits</a><a class="btn" href="index.html">All chapters</a></div>
+</div>
+
+</div>
+<script>
+window.CHAPTER = { id: "ch13-counting" };
+window.QUIZ = [
+ {
+  "q": "You have 3 shirts and 4 trousers. How many outfits?",
+  "o": [
+   "7",
+   "12",
+   "24",
+   "81"
+  ],
+  "a": 1,
+  "why": "3 × 4 = 12."
+ },
+ {
+  "q": "In how many ways can the letters of MATH be arranged?",
+  "o": [
+   "24",
+   "16",
+   "12",
+   "4"
+  ],
+  "a": 0,
+  "why": "4 × 3 × 2 × 1 = 24."
+ },
+ {
+  "q": "In how many ways can 5 people stand in a row?",
+  "o": [
+   "25",
+   "60",
+   "5",
+   "120"
+  ],
+  "a": 3,
+  "why": "5! = 120."
+ },
+ {
+  "q": "In how many ways can a team of 3 be chosen from 7 people?",
+  "o": [
+   "210",
+   "21",
+   "35",
+   "42"
+  ],
+  "a": 2,
+  "why": "7 × 6 × 5 ÷ 6 = 35."
+ },
+ {
+  "q": "A president and a secretary are chosen from 5 people (different people). How many ways?",
+  "o": [
+   "10",
+   "20",
+   "25",
+   "15"
+  ],
+  "a": 1,
+  "why": "5 choices for president and 4 for secretary: 20."
+ },
+ {
+  "q": "Two dice are thrown. What is the probability that the sum is 7?",
+  "o": [
+   "1/6",
+   "1/12",
+   "7/36",
+   "1/9"
+  ],
+  "a": 0,
+  "why": "6 favourable outcomes out of 36 is 1/6."
+ },
+ {
+  "q": "A coin is tossed twice. What is the probability of at least one head?",
+  "o": [
+   "1/2",
+   "1/4",
+   "2/3",
+   "3/4"
+  ],
+  "a": 3,
+  "why": "Outcomes HH, HT, TH, TT. Only TT has no head, so 3 out of 4."
+ },
+ {
+  "q": "A committee has 2 men and 1 woman, chosen from 5 men and 4 women. How many committees?",
+  "o": [
+   "90",
+   "36",
+   "40",
+   "20"
+  ],
+  "a": 2,
+  "why": "Men: 5 × 4 ÷ 2 = 10 ways. Woman: 4 ways. Total 10 × 4 = 40."
+ },
+ {
+  "q": "A bag has 3 red and 5 blue balls. One ball is drawn at random. What is the probability it is red?",
+  "o": [
+   "3/5",
+   "3/8",
+   "1/3",
+   "5/8"
+  ],
+  "a": 1,
+  "why": "3 red out of 8 balls in total."
+ }
+];
+</script>
+<script src="learn.js"></script>
+</body>
+</html>

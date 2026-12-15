@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0E6B5A">
+<meta name="referrer" content="no-referrer">
+<title>Chapter 12: Remainders and unit digits</title>
+<link rel="icon" type="image/png" href="../favicon-96.png">
+<link rel="stylesheet" href="learn.css">
+</head>
+<body>
+<div class="top"><a href="index.html">All chapters</a><div class="t">Chapter 12 · Remainders and unit digits</div></div>
+<div class="wrap">
+
+<div class="hero">
+  <span class="no">CHAPTER 12</span>
+  <h1>Remainders and unit digits</h1>
+  <p>Powers look scary, but their last digits and remainders <b>repeat in short cycles.</b> Find the cycle and the question is over.</p>
+  <div class="meta"><span>About 1 to 2 sittings</span><span>Level: CAT</span><span>9 practice questions</span></div>
+</div>
+
+<div class="card">
+  <h2><span class="step">1</span>Unit digits repeat in cycles</h2>
+  <p>Powers of 2 end in 2, 4, 8, 6, then repeat. Powers of 3 end in 3, 9, 7, 1. Powers of 7: 7, 9, 3, 1. Powers of 9: 9, 1. Cycle length is at most 4, so divide the power by 4 and look at the remainder (remainder 0 means the last number in the cycle).</p><div class="ex"><div class="q">Unit digit of 7<sup>23</sup>?</div><ol><li>Cycle of 7: 7, 9, 3, 1 (length 4)</li><li>23 ÷ 4 leaves 3</li><li>Third in the cycle: 3</li></ol><span class="ans">Answer: 3</span></div>
+</div>
+
+<div class="card">
+  <h2><span class="step">2</span>Remainders multiply</h2>
+  <p>The remainder of a product is the product of the remainders (then take the remainder again).</p><div class="ex"><div class="q">Remainder when 13 × 17 is divided by 5?</div><ol><li>13 leaves 3, 17 leaves 2</li><li>3 × 2 = 6, and 6 leaves 1 on division by 5</li></ol><span class="ans">Answer: 1</span></div>
+</div>
+
+<div class="card">
+  <h2><span class="step">3</span>Find the cycle of remainders</h2>
+  <div class="ex"><div class="q">Remainder when 2<sup>100</sup> is divided by 7?</div><ol><li>2¹ = 2, 2² = 4, 2³ = 8 which leaves 1</li><li>So the cycle of remainders is 2, 4, 1 (length 3)</li><li>100 ÷ 3 leaves 1, so take the first: 2</li></ol><span class="ans">Answer: 2</span></div><div class="why"><b>A shortcut</b>Remainder −1 is just as good as remainder 4 or 6. 5 divided by 6 leaves 5, which is −1. So 5 to any even power leaves 1 and to any odd power leaves 5.</div>
+</div>
+
+<div class="card">
+  <h2>Want a second explanation?</h2>
+  <p>Search YouTube for this topic, pick a short video from a channel you like, and pause often. Your own notes after watching matter more than the video.</p>
+  <a class="btn" style="color:#fff" href="https://www.youtube.com/results?search_query=remainders+unit+digit+cycles+CAT+number+system" target="_blank" rel="noopener">Search YouTube for this topic</a>
+</div>
+
+<div class="card">
+  <h2>Try it yourself</h2>
+  <p>Work each one on paper first, then tap your answer. You get the reason straight away.</p>
+  <div id="quiz"></div>
+</div>
+
+<div class="card">
+  <h2>Before you close this page</h2>
+  <div class="log"><b>Mistake log (2 minutes)</b>One line per miss: what you did, and what the right idea is.</div>
+  <p>Then go back to Murshid and tick today's task.</p>
+  <div class="nav"><a class="btn ghost" style="color:#0a5446" href="ch11-progressions.html">Back: Progressions</a><a class="btn" href="ch13-counting.html">Next: Counting and probability</a></div>
+</div>
+
+</div>
+<script>
+window.CHAPTER = { id: "ch12-remainders" };
+window.QUIZ = [
+ {
+  "q": "What is the unit digit of 7²³?",
+  "o": [
+   "3",
+   "7",
+   "9",
+   "1"
+  ],
+  "a": 0,
+  "why": "The cycle is 7, 9, 3, 1. 23 leaves 3 on division by 4, so the third entry, 3."
+ },
+ {
+  "q": "What is the unit digit of 2⁵⁰?",
+  "o": [
+   "2",
+   "6",
+   "8",
+   "4"
+  ],
+  "a": 3,
+  "why": "The cycle is 2, 4, 8, 6. 50 leaves 2 on division by 4, so the second entry, 4."
+ },
+ {
+  "q": "What is the unit digit of 3⁴⁵?",
+  "o": [
+   "1",
+   "7",
+   "3",
+   "9"
+  ],
+  "a": 2,
+  "why": "The cycle is 3, 9, 7, 1. 45 leaves 1 on division by 4, so the first entry, 3."
+ },
+ {
+  "q": "What is the unit digit of 9¹⁰¹?",
+  "o": [
+   "1",
+   "9",
+   "7",
+   "3"
+  ],
+  "a": 1,
+  "why": "Odd powers of 9 end in 9 and even powers end in 1."
+ },
+ {
+  "q": "What is the remainder when 13 × 17 is divided by 5?",
+  "o": [
+   "1",
+   "0",
+   "2",
+   "3"
+  ],
+  "a": 0,
+  "why": "13 leaves 3 and 17 leaves 2. 3 × 2 = 6, which leaves 1."
+ },
+ {
+  "q": "What is the remainder when 2¹⁰⁰ is divided by 7?",
+  "o": [
+   "1",
+   "4",
+   "6",
+   "2"
+  ],
+  "a": 3,
+  "why": "Remainders of powers of 2 cycle 2, 4, 1 (length 3). 100 leaves 1 on division by 3, so 2."
+ },
+ {
+  "q": "What is the remainder when 5¹⁰⁰ is divided by 6?",
+  "o": [
+   "5",
+   "0",
+   "1",
+   "4"
+  ],
+  "a": 2,
+  "why": "5 leaves −1 on division by 6. (−1) to an even power is 1."
+ },
+ {
+  "q": "What is the remainder when 10⁵⁰ is divided by 9?",
+  "o": [
+   "0",
+   "1",
+   "9",
+   "5"
+  ],
+  "a": 1,
+  "why": "10 leaves 1 on division by 9, so every power of 10 leaves 1."
+ },
+ {
+  "q": "What is the remainder when 2¹⁵ is divided by 9?",
+  "o": [
+   "8",
+   "1",
+   "2",
+   "4"
+  ],
+  "a": 0,
+  "why": "2⁶ = 64 leaves 1 on division by 9, so the cycle has length 6. 15 leaves 3 on division by 6, so 2³ = 8."
+ }
+];
+</script>
+<script src="learn.js"></script>
+</body>
+</html>

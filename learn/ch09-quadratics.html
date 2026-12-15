@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0E6B5A">
+<meta name="referrer" content="no-referrer">
+<title>Chapter 9: Quadratic equations</title>
+<link rel="icon" type="image/png" href="../favicon-96.png">
+<link rel="stylesheet" href="learn.css">
+</head>
+<body>
+<div class="top"><a href="index.html">All chapters</a><div class="t">Chapter 9 · Quadratic equations</div></div>
+<div class="wrap">
+
+<div class="hero">
+  <span class="no">CHAPTER 9</span>
+  <h1>Quadratic equations</h1>
+  <p>A quadratic is an equation with an x². You will meet it as <b>factorising</b>, as <b>the sum and product of roots</b>, and as <b>do real roots exist.</b> Learn all three; each takes a minute.</p>
+  <div class="meta"><span>About 1 to 2 sittings</span><span>Level: CAT</span><span>8 practice questions</span></div>
+</div>
+
+<div class="card">
+  <h2><span class="step">1</span>Solve by factorising</h2>
+  <p>x² − 5x + 6 = 0. Find two numbers that multiply to +6 and add to −5. They are −2 and −3.</p><div class="ex"><div class="q">Solve x² − 5x + 6 = 0</div><ol><li>Factorise: (x − 2)(x − 3) = 0</li><li>Either x − 2 = 0 or x − 3 = 0</li></ol><span class="ans">Answer: x = 2 or x = 3</span></div>
+</div>
+
+<div class="card">
+  <h2><span class="step">2</span>Sum and product of roots</h2>
+  <p>For ax² + bx + c = 0 with roots p and q:</p><div class="big">p + q = −b/a · pq = c/a</div><div class="ex"><div class="q">Find the sum and product of the roots of 2x² − 10x + 8 = 0.</div><ol><li>Sum = −(−10)/2 = 5</li><li>Product = 8/2 = 4</li></ol><span class="ans">Answer: 5 and 4</span></div><div class="why"><b>Why it is useful</b>You can build an equation from its roots. Roots 4 and −3: sum 1, product −12, so x² − x − 12 = 0.</div>
+</div>
+
+<div class="card">
+  <h2><span class="step">3</span>The formula and the discriminant</h2>
+  <p>x = (−b ± √(b² − 4ac)) ÷ 2a. The part under the root, <b>D = b² − 4ac</b>, tells you about the roots:</p><ul><li>D &gt; 0: two different real roots</li><li>D = 0: one repeated real root</li><li>D &lt; 0: no real roots</li></ul><div class="ex"><div class="q">Does x² + 2x + 5 = 0 have real roots?</div><ol><li>D = 4 − 20 = −16</li><li>D is negative</li></ol><span class="ans">Answer: No real roots</span></div>
+</div>
+
+<div class="card">
+  <h2>Want a second explanation?</h2>
+  <p>Search YouTube for this topic, pick a short video from a channel you like, and pause often. Your own notes after watching matter more than the video.</p>
+  <a class="btn" style="color:#fff" href="https://www.youtube.com/results?search_query=quadratic+equations+roots+discriminant+CAT" target="_blank" rel="noopener">Search YouTube for this topic</a>
+</div>
+
+<div class="card">
+  <h2>Try it yourself</h2>
+  <p>Work each one on paper first, then tap your answer. You get the reason straight away.</p>
+  <div id="quiz"></div>
+</div>
+
+<div class="card">
+  <h2>Before you close this page</h2>
+  <div class="log"><b>Mistake log (2 minutes)</b>One line per miss: what you did, and what the right idea is.</div>
+  <p>Then go back to Murshid and tick today's task.</p>
+  <div class="nav"><a class="btn ghost" style="color:#0a5446" href="ch08-time-work.html">Back: Time and work</a><a class="btn" href="ch10-inequalities.html">Next: Inequalities and modulus</a></div>
+</div>
+
+</div>
+<script>
+window.CHAPTER = { id: "ch09-quadratics" };
+window.QUIZ = [
+ {
+  "q": "What are the roots of x² − 5x + 6 = 0?",
+  "o": [
+   "−2 and −3",
+   "2 and 3",
+   "1 and 6",
+   "−1 and 6"
+  ],
+  "a": 1,
+  "why": "(x − 2)(x − 3) = 0, so x = 2 or 3. Check: 2 + 3 = 5 and 2 × 3 = 6."
+ },
+ {
+  "q": "What is the smaller root of x² − 7x + 12 = 0?",
+  "o": [
+   "3",
+   "4",
+   "2",
+   "6"
+  ],
+  "a": 0,
+  "why": "(x − 3)(x − 4) = 0, so the roots are 3 and 4."
+ },
+ {
+  "q": "What is the sum of the roots of 2x² − 10x + 8 = 0?",
+  "o": [
+   "4",
+   "−5",
+   "10",
+   "5"
+  ],
+  "a": 3,
+  "why": "Sum = −b/a = 10 ÷ 2 = 5."
+ },
+ {
+  "q": "What is the product of the roots of 2x² − 10x + 8 = 0?",
+  "o": [
+   "8",
+   "5",
+   "4",
+   "−4"
+  ],
+  "a": 2,
+  "why": "Product = c/a = 8 ÷ 2 = 4."
+ },
+ {
+  "q": "Which equation has roots 4 and −3?",
+  "o": [
+   "x² + x − 12 = 0",
+   "x² − x − 12 = 0",
+   "x² − x + 12 = 0",
+   "x² − 7x − 12 = 0"
+  ],
+  "a": 1,
+  "why": "Sum = 1, product = −12, so x² − (sum)x + product = x² − x − 12."
+ },
+ {
+  "q": "What is the positive root of x² − 2x − 15 = 0?",
+  "o": [
+   "5",
+   "3",
+   "15",
+   "−5"
+  ],
+  "a": 0,
+  "why": "(x − 5)(x + 3) = 0 gives 5 and −3."
+ },
+ {
+  "q": "What is the discriminant of x² − 4x + 4?",
+  "o": [
+   "4",
+   "−4",
+   "16",
+   "0"
+  ],
+  "a": 3,
+  "why": "b² − 4ac = 16 − 16 = 0. One repeated root, x = 2."
+ },
+ {
+  "q": "How many real roots does x² + 2x + 5 = 0 have?",
+  "o": [
+   "One",
+   "Two",
+   "None",
+   "Cannot say"
+  ],
+  "a": 2,
+  "why": "D = 4 − 20 = −16, which is negative, so no real roots."
+ }
+];
+</script>
+<script src="learn.js"></script>
+</body>
+</html>
